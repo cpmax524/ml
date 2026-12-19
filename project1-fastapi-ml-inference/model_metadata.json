@@ -1,0 +1,31 @@
+{
+  "model_type": "LinearRegression (NumPy OLS)",
+  "training_backend": "numpy-fallback",
+  "pipeline_steps": [
+    "scaler",
+    "regressor"
+  ],
+  "problem_type": "regression",
+  "dataset": "Synthetic Housing Dataset (1,000 samples)",
+  "features": [
+    "square_footage",
+    "bedrooms",
+    "bathrooms",
+    "age"
+  ],
+  "target": "price",
+  "currency": "USD",
+  "total_samples": 1000,
+  "training_samples": 800,
+  "test_samples": 200,
+  "test_mae": 13672.9,
+  "test_rmse": 16844.64,
+  "test_r2": 0.9948,
+  "candidate_metrics": {
+    "LinearRegression (NumPy OLS)": {
+      "mae": 13672.9,
+      "rmse": 16844.64,
+      "r2_score": 0.9948
+    }
+  }
+}
